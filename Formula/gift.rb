@@ -1,8 +1,8 @@
 # This file belongs in a separate tap repository:
-#   github.com/sneeu/homebrew-gift/Formula/gift.rb
+#   github.com/sneeu/homebrew-tap/Formula/gift.rb
 #
 # Users install with:
-#   brew install sneeu/gift/gift
+#   brew install sneeu/tap/gift
 #
 # To update for a new release, run the update-formula workflow or edit
 # the version and sha256 values below and push to the tap repo.
