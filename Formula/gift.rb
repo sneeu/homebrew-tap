@@ -10,20 +10,20 @@
 class Gift < Formula
   desc "Terminal UI for managing a GIF library stored in S3"
   homepage "https://github.com/sneeu/gift"
-  version "0.1.4"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/sneeu/gift/releases/download/v#{version}/gift-macos-aarch64.tar.gz"
-      sha256 "d2535f562fe1725b71c75f7ce1cf61efce9b71ae9e9b63f517c24cfe32e53b90"
+      sha256 "4db3d63106f57a60914dcbc7ba883ceeebc18df7a71ddf7bf15651c1a90692ea"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/sneeu/gift/releases/download/v#{version}/gift-linux-x86_64.tar.gz"
-      sha256 "b44dfbcc070723655ff66539c7e0457d8d56c5b11cd998cf76551010e151c952"
+      sha256 "a4471b51921e6d8d3df7a55993da7c8129208e71e3bef4b59d57dfb30e732fe3"
     end
   end
 
